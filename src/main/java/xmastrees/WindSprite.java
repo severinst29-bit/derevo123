@@ -51,7 +51,7 @@ public class WindSprite extends TextureAtlasSprite {
     public static class Register {
         @SubscribeEvent
         public static void stitch(TextureStitchEvent.Pre event) {
-            String[] names = {"br_light", "br_snow", "br_spruce", "cl_birch", "cl_birch_snow", "cl_cherry", "cl_cherry_snow", "cl_oak", "cl_oak_snow"};
+            String[] names = {"br_light_w0", "br_light_w1", "br_light_w2", "br_light_w3", "br_light_w4", "br_snow_w0", "br_snow_w1", "br_snow_w2", "br_snow_w3", "br_snow_w4", "br_spruce_w0", "br_spruce_w1", "br_spruce_w2", "br_spruce_w3", "br_spruce_w4", "cl_birch_w0", "cl_birch_w1", "cl_birch_w2", "cl_birch_w3", "cl_birch_w4", "cl_birch_snow_w0", "cl_birch_snow_w1", "cl_birch_snow_w2", "cl_birch_snow_w3", "cl_birch_snow_w4", "cl_cherry_w0", "cl_cherry_w1", "cl_cherry_w2", "cl_cherry_w3", "cl_cherry_w4", "cl_cherry_snow_w0", "cl_cherry_snow_w1", "cl_cherry_snow_w2", "cl_cherry_snow_w3", "cl_cherry_snow_w4", "cl_oak_w0", "cl_oak_w1", "cl_oak_w2", "cl_oak_w3", "cl_oak_w4", "cl_oak_snow_w0", "cl_oak_snow_w1", "cl_oak_snow_w2", "cl_oak_snow_w3", "cl_oak_snow_w4"};
             for (String n : names) {
                 event.getMap().setTextureEntry(new WindSprite(XmasTrees.MODID + ":blocks/" + n));
             }

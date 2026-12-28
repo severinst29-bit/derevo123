@@ -8,7 +8,26 @@
  },
  "variants": {
   "normal": [
-   {}
+   {
+    "model": "xmastrees:medium_w0.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:medium_w1.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:medium_w2.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:medium_w3.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:medium_w4.obj",
+    "weight": 1
+   }
   ],
   "inventory": [
    {

@@ -8,7 +8,26 @@
  },
  "variants": {
   "normal": [
-   {}
+   {
+    "model": "xmastrees:oak_small_w0.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:oak_small_w1.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:oak_small_w2.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:oak_small_w3.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:oak_small_w4.obj",
+    "weight": 1
+   }
   ],
   "inventory": [
    {

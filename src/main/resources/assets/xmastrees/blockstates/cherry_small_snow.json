@@ -8,7 +8,26 @@
  },
  "variants": {
   "normal": [
-   {}
+   {
+    "model": "xmastrees:cherry_small_snow_w0.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:cherry_small_snow_w1.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:cherry_small_snow_w2.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:cherry_small_snow_w3.obj",
+    "weight": 1
+   },
+   {
+    "model": "xmastrees:cherry_small_snow_w4.obj",
+    "weight": 1
+   }
   ],
   "inventory": [
    {
