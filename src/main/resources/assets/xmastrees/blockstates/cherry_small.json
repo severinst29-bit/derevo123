@@ -1,0 +1,48 @@
+{
+ "forge_marker": 1,
+ "defaults": {
+  "model": "xmastrees:cherry_small.obj",
+  "custom": {
+   "flip-v": true
+  }
+ },
+ "variants": {
+  "normal": [
+   {}
+  ],
+  "inventory": [
+   {
+    "transform": {
+     "gui": {
+      "rotation": [
+       {
+        "x": 30
+       },
+       {
+        "y": 45
+       }
+      ],
+      "scale": 0.261,
+      "translation": [
+       0,
+       -0.3,
+       0
+      ]
+     },
+     "ground": {
+      "scale": 0.131
+     },
+     "fixed": {
+      "scale": 0.131
+     },
+     "thirdperson_righthand": {
+      "scale": 0.131
+     },
+     "firstperson_righthand": {
+      "scale": 0.131
+     }
+    }
+   }
+  ]
+ }
+}

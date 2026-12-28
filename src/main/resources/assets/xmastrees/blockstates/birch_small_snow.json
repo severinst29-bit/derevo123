@@ -1,0 +1,48 @@
+{
+ "forge_marker": 1,
+ "defaults": {
+  "model": "xmastrees:birch_small_snow.obj",
+  "custom": {
+   "flip-v": true
+  }
+ },
+ "variants": {
+  "normal": [
+   {}
+  ],
+  "inventory": [
+   {
+    "transform": {
+     "gui": {
+      "rotation": [
+       {
+        "x": 30
+       },
+       {
+        "y": 45
+       }
+      ],
+      "scale": 0.215,
+      "translation": [
+       0,
+       -0.32,
+       0
+      ]
+     },
+     "ground": {
+      "scale": 0.107
+     },
+     "fixed": {
+      "scale": 0.107
+     },
+     "thirdperson_righthand": {
+      "scale": 0.107
+     },
+     "firstperson_righthand": {
+      "scale": 0.107
+     }
+    }
+   }
+  ]
+ }
+}

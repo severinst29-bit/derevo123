@@ -1,0 +1,48 @@
+{
+ "forge_marker": 1,
+ "defaults": {
+  "model": "xmastrees:small_snow.obj",
+  "custom": {
+   "flip-v": true
+  }
+ },
+ "variants": {
+  "normal": [
+   {}
+  ],
+  "inventory": [
+   {
+    "transform": {
+     "gui": {
+      "rotation": [
+       {
+        "x": 30
+       },
+       {
+        "y": 45
+       }
+      ],
+      "scale": 0.167,
+      "translation": [
+       0,
+       -0.341,
+       0
+      ]
+     },
+     "ground": {
+      "scale": 0.084
+     },
+     "fixed": {
+      "scale": 0.084
+     },
+     "thirdperson_righthand": {
+      "scale": 0.084
+     },
+     "firstperson_righthand": {
+      "scale": 0.084
+     }
+    }
+   }
+  ]
+ }
+}

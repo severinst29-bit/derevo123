@@ -1,0 +1,48 @@
+{
+ "forge_marker": 1,
+ "defaults": {
+  "model": "xmastrees:large_newyear_snow.obj",
+  "custom": {
+   "flip-v": true
+  }
+ },
+ "variants": {
+  "normal": [
+   {}
+  ],
+  "inventory": [
+   {
+    "transform": {
+     "gui": {
+      "rotation": [
+       {
+        "x": 30
+       },
+       {
+        "y": 45
+       }
+      ],
+      "scale": 0.069,
+      "translation": [
+       0,
+       -0.381,
+       0
+      ]
+     },
+     "ground": {
+      "scale": 0.035
+     },
+     "fixed": {
+      "scale": 0.035
+     },
+     "thirdperson_righthand": {
+      "scale": 0.035
+     },
+     "firstperson_righthand": {
+      "scale": 0.035
+     }
+    }
+   }
+  ]
+ }
+}
