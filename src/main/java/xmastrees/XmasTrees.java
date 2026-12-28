@@ -18,7 +18,7 @@ public class XmasTrees {
 
     static final CreativeTabs TAB = new CreativeTabs(MODID) {
         @Override
-        public ItemStack getTabIconItem() {
+        public ItemStack createIcon() {
             return new ItemStack(BLOCKS[5]);
         }
     };

@@ -19,7 +19,7 @@ public class BlockTree extends Block {
     public BlockTree(String name) {
         super(Material.WOOD);
         setRegistryName(XmasTrees.MODID, name);
-        setUnlocalizedName(XmasTrees.MODID + "." + name);
+        setTranslationKey(XmasTrees.MODID + "." + name);
         setCreativeTab(XmasTrees.TAB);
         setHardness(0.5F);
         setSoundType(SoundType.PLANT);
@@ -51,7 +51,7 @@ public class BlockTree extends Block {
 
     @Override
     @SideOnly(Side.CLIENT)
-    public BlockRenderLayer getBlockLayer() {
+    public BlockRenderLayer getRenderLayer() {
         return BlockRenderLayer.CUTOUT_MIPPED;
     }
 }
