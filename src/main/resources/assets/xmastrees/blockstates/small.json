@@ -4,7 +4,8 @@
   "model": "xmastrees:small.obj",
   "custom": {
    "flip-v": true
-  }
+  },
+  "smooth_lighting": false
  },
  "variants": {
   "normal": [

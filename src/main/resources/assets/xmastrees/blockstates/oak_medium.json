@@ -4,7 +4,8 @@
   "model": "xmastrees:oak_medium.obj",
   "custom": {
    "flip-v": true
-  }
+  },
+  "smooth_lighting": false
  },
  "variants": {
   "normal": [

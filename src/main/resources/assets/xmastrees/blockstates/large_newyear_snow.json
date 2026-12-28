@@ -4,7 +4,8 @@
   "model": "xmastrees:large_newyear_snow.obj",
   "custom": {
    "flip-v": true
-  }
+  },
+  "smooth_lighting": false
  },
  "variants": {
   "normal": [

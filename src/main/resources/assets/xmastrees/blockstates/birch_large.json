@@ -4,7 +4,8 @@
   "model": "xmastrees:birch_large.obj",
   "custom": {
    "flip-v": true
-  }
+  },
+  "smooth_lighting": false
  },
  "variants": {
   "normal": [
